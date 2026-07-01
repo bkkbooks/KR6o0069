@@ -1,0 +1,74 @@
+canonical_identifier: bkk:krp/KR6o0069/T/v1
+canonical_location: https://kanripo.org/bkk/KR6o0069/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 廣釋菩提心論
+  identifiers:
+    krp: KR6o0069
+    cbeta: T32n1664
+    cbeta_old_id: T32n1664
+    authorityid: CA0001292
+    json_key: T1664
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T32/T32n1664.xml
+    old_id: T32n1664
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6o0069_000-T.yaml, hash: 'sha256:1e16076927952ae87a9ce1fce7200029d5c91676ad15877eb4cecd27dedfa198'}
+  - {seq: 1, filename: KR6o0069_001-T.yaml, hash: 'sha256:5b749ed88e30099b1668cdc78cd50f0648b4d90e8ca3043a2af3090b456b9bd8'}
+  - {seq: 2, filename: KR6o0069_002-T.yaml, hash: 'sha256:b319e95b29c1e36dbd84b55e8799b538c83415b99842def05a30877514d11978'}
+  - {seq: 3, filename: KR6o0069_003-T.yaml, hash: 'sha256:f1fe5a97702abf90f65dcf65a6c53cae93ec9013031fedb5d78d07b8278f3acf'}
+  - {seq: 4, filename: KR6o0069_004-T.yaml, hash: 'sha256:c3b557fa61dc49b5cebb24835718770b70bee7c8b45ff1bace23f7ba9794518f'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6o0069_000-T.markers.yaml, hash: 'sha256:1feb9757b512fbc452411d30606d7a461e55afc209ee5a952f30aad14926dc03'}
+  - {seq: 1, role: markers, filename: assets/KR6o0069_001-T.markers.yaml, hash: 'sha256:3e43a56a31f9bf5d817c140aad91a4970a5fff1924d5f488cda9911764156f3d'}
+  - {seq: 2, role: markers, filename: assets/KR6o0069_002-T.markers.yaml, hash: 'sha256:fe2ffd08c44c6c4e6332598289c945b7e87f5a90c31a2bc73c99da9e316d038e'}
+  - {seq: 3, role: markers, filename: assets/KR6o0069_003-T.markers.yaml, hash: 'sha256:5c399b1877d1dbec3084f8db58a0a7252d49c8b9fbb792b3d17a34421a99dcb4'}
+  - {seq: 4, role: markers, filename: assets/KR6o0069_004-T.markers.yaml, hash: 'sha256:66b1cdb8ae2870832e49059afff3fdac1ed283d90b94669528e91fbcd632a016'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6o0069_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 3121
+  label: 廣釋菩提心論卷第一
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6o0069_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 3193
+  label: 廣釋菩提心論卷第二
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6o0069_T_003-juan-start
+    span:
+    - body
+    - 0
+    - 3678
+  label: 廣釋菩提心論卷第三
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6o0069_T_004-juan-start
+    span:
+    - body
+    - 0
+    - 2708
+  label: 廣釋菩提心論卷第四
+  type: juan
+  level: 1
+hash: sha256:0e0c681953043231f850c653adb0860aa942880e7d8f0b6792641808a995f969
