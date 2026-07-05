@@ -15,7 +15,6 @@ markers:
   - {type: line-break, offset: 21, content: '', id: KR6o0069_T_002-0565b08, ed: T, 'n': 0565b08}
   - {type: xml-element, offset: 21, content: '', id: pT32p0565b0801, name: p, role: open, attrs: {'xml:id': pT32p0565b0801}}
   - {type: punctuation, offset: 26, content: 《, id: KR6o0069_T_002-bkkpn1}
-  - {type: substitution, offset: 26, original: 毘, replacement: 毗, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4510}}
   - {type: punctuation, offset: 33, content: 》, id: KR6o0069_T_002-bkkpn2}
   - {type: punctuation, offset: 34, content: ：, id: KR6o0069_T_002-bkkpn3}
   - {type: line-break, offset: 38, content: '', id: KR6o0069_T_002-0565b09, ed: T, 'n': 0565b09}
@@ -589,7 +588,6 @@ markers:
   - {type: punctuation, offset: 2393, content: 、, id: KR6o0069_T_002-bkkpn379}
   - {type: punctuation, offset: 2394, content: 、, id: KR6o0069_T_002-bkkpn380}
   - {type: punctuation, offset: 2397, content: ，, id: KR6o0069_T_002-bkkpn381}
-  - {type: substitution, offset: 2399, original: 毘, replacement: 毗, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4510}}
   - {type: punctuation, offset: 2404, content: 。, id: KR6o0069_T_002-bkkpn382}
   - {type: xml-element, offset: 2404, content: '', id: pT32p0567a0901_end, name: p, role: close, attrs: {'xml:id': pT32p0567a0901}}
   - {type: line-break, offset: 2404, content: '', id: KR6o0069_T_002-0567a11, ed: T, 'n': 0567a11}
@@ -780,4 +778,4 @@ markers:
   - {type: line-break, offset: 3193, content: '', id: KR6o0069_T_002-0567c03, ed: T, 'n': 0567c03}
   - {type: line-break, offset: 3193, content: '', id: KR6o0069_T_002-0567c04, ed: T, 'n': 0567c04}
   back: []
-hash: sha256:d14a67b37dfe3d7c38c082eb25e8aad6859be7378a57cfdd86a159859847781a
+hash: sha256:0e473118c4f7524022d0b72e8fb59c8903a3e12b3db7689a3708912732201583
